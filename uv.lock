@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.12'",
@@ -419,14 +419,14 @@ wheels = [
 
 [[package]]
 name = "djangorestframework-datatables"
-version = "0.7.2"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "djangorestframework" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c7/a0/7481fee713387fd5c632b05c1d95c32f5b2ea6e1e8f15c9cf1894e1895a8/djangorestframework_datatables-0.7.2.tar.gz", hash = "sha256:d7953968088ceb14968621a0c0a83d2f39ec1cda24b5ebe1240f3c9619bc7129", size = 19647, upload-time = "2024-06-14T17:11:41.742Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a3/db/b7a8c5b44cdc76d1b935b7de7ebe358dbc0b0f7e11271878e901dc0ff347/djangorestframework_datatables-0.8.0.tar.gz", hash = "sha256:a21b0522a9c778b2e005f176b03986d4aa6a10f8aba245eddce6217f2ac2b345", size = 22183, upload-time = "2026-12-15T10:02:13.551Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f3/25/17cd01982c7299cbca9e20247e73c83bfa53a0ed9e8b7735c915c1bb6675/djangorestframework_datatables-0.7.2-py2.py3-none-any.whl", hash = "sha256:fd5747b1e3d0bfb84713a975394dd4d879b57ee8bc66cc0f97566fa67f4406f4", size = 15303, upload-time = "2024-06-14T17:11:39.658Z" },
+    { url = "https://files.pythonhosted.org/packages/50/29/4a7a1b08f23518c8ce9076df0faaf69dfabe11f1282f7aec58e9e9e1cc2d/djangorestframework_datatables-0.8.0-py2.py3-none-any.whl", hash = "sha256:c59fd7144646c774916ddd006d8a22ff8fa58fb2cec892be1cd3980f62a2bc48", size = 15785, upload-time = "2026-12-15T10:02:12.573Z" },
 ]
 
 [[package]]
